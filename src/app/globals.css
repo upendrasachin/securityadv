@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0a09;
+  color: #f3f1ec;
+}
+
+::selection {
+  background-color: #c9a15a;
+  color: #0a0a09;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Fine schematic grid, evocative of a blueprint or survey drawing. */
+.blueprint-bg {
+  background-image:
+    linear-gradient(to right, rgba(243, 241, 236, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 241, 236, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: center top;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+.numeral {
+  font-variant-numeric: tabular-nums;
+}
